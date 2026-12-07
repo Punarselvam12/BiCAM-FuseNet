@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite this repository using its verified author and release metadata."
+title: "BiCAM-FuseNet: Bidirectional Cross-Attention Multimodal Fusion Network"
+type: software
+authors:
+  - name: "BiCAM-FuseNet contributors"
+version: 0.1.0
